@@ -53,3 +53,11 @@ AI 对话、章节讲解、自动出题及 AI 总结等功能需要联网与有�
 应用使用临时签名。使用前应核对项目交付来源和文件哈希。正式面向外部分发以签名和公证后的产物为准。
 
 据项目方确认，本轮 macOS 设备验收已完成。具体系统版本覆盖和交互结果以设备记录为准。真实模型专项结果以单独测试记录为准。如启动异常，先查看数据目录中的 desktop.log。
+
+## 参考文献
+
+磁盘映像安装和模型配置可查［1］［2］。
+
+[1] Apple. Install and uninstall apps from the internet or a disc on Mac［EB/OL］。 [官方来源](https://support.apple.com/en-az/guide/mac-help/mh35835/27/mac/27)
+
+[2] 深度求索. DeepSeek API 文档：首次调用 API［EB/OL］。 [官方来源](https://api-docs.deepseek.com/zh-cn/)
