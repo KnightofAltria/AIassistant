@@ -59,11 +59,3 @@ Word 报告、档案、讲解及原资料导出使用系统保存对话框；外
 Windows 安装包已完成构建和包检查。据项目方确认，本轮 Windows 设备验收已完成。真实模型专项结果以单独测试记录为准。本包针对 x64，未制作 Windows 32 位或 ARM64 原生版本。
 
 内置环境：CPython 3.13.17、pywebview 6.2.1、pythonnet 3.2.1、WebView2 158.0.4370.33。依赖版本、官方来源和 SHA256 见“构建信息.json”；完整文件校验清单见“文件清单_SHA256.json”。固定 WebView2 随软件包更新。
-
-## 参考文献
-
-固定版本运行时分发和模型配置可查［1］［2］。
-
-[1] Microsoft. Distribute your app and the WebView2 Runtime［EB/OL］。 [官方来源](https://learn.microsoft.com/microsoft-edge/webview2/concepts/distribution)
-
-[2] 深度求索. DeepSeek API 文档：首次调用 API［EB/OL］。 [官方来源](https://api-docs.deepseek.com/zh-cn/)
